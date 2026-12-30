@@ -226,7 +226,7 @@ useEffect(() => {
 }, [])
   const [liked, setLiked] = useState([2])
   const [confessions, setConfessions] = useState(initialConfessions)
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(true)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [toast, setToast] = useState('')
   const location = useLocation()
